@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <linearGradient id="coldBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#082f49"/>
+      <stop offset="100%" stop-color="#0c4a6e"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#coldBg)"/>
+  <rect x="0" y="380" width="800" height="120" fill="#e0f2fe"/>
+  <!-- Insulated wall panels -->
+  <line x1="160" y1="0" x2="160" y2="380" stroke="#38bdf8" stroke-opacity="0.25" stroke-width="2"/>
+  <line x1="320" y1="0" x2="320" y2="380" stroke="#38bdf8" stroke-opacity="0.25" stroke-width="2"/>
+  <line x1="480" y1="0" x2="480" y2="380" stroke="#38bdf8" stroke-opacity="0.25" stroke-width="2"/>
+  <line x1="640" y1="0" x2="640" y2="380" stroke="#38bdf8" stroke-opacity="0.25" stroke-width="2"/>
+  <!-- Cooling Evaporator Unit -->
+  <rect x="250" y="36" width="300" height="62" rx="10" fill="#bae6fd" stroke="#0284c7" stroke-width="3"/>
+  <circle cx="310" cy="67" r="18" fill="#0369a1"/>
+  <circle cx="400" cy="67" r="18" fill="#0369a1"/>
+  <circle cx="490" cy="67" r="18" fill="#0369a1"/>
+  <!-- Digital Temp Display -->
+  <rect x="615" y="42" width="130" height="52" rx="8" fill="#0f172a" stroke="#38bdf8" stroke-width="2"/>
+  <text x="635" y="75" fill="#38bdf8" font-family="monospace" font-size="24" font-weight="bold">2.4°C</text>
+  <!-- Stainless Steel Cold Racks -->
+  <rect x="85" y="135" width="280" height="245" fill="#0f172a" fill-opacity="0.35" stroke="#7dd3fc" stroke-width="3"/>
+  <rect x="95" y="210" width="260" height="6" fill="#bae6fd"/>
+  <rect x="95" y="295" width="260" height="6" fill="#bae6fd"/>
+  <rect x="108" y="155" width="72" height="55" rx="6" fill="#f8fafc" stroke="#0284c7" stroke-width="2"/>
+  <rect x="192" y="155" width="72" height="55" rx="6" fill="#38bdf8" stroke="#0369a1" stroke-width="2"/>
+  <rect x="276" y="155" width="66" height="55" rx="6" fill="#f8fafc" stroke="#0284c7" stroke-width="2"/>
+  <rect x="108" y="236" width="110" height="59" rx="6" fill="#2dd4bf" stroke="#0f766e" stroke-width="2"/>
+  <rect x="228" y="236" width="114" height="59" rx="6" fill="#f8fafc" stroke="#0284c7" stroke-width="2"/>
+  <!-- Insulated Pharma Crates -->
+  <rect x="435" y="135" width="280" height="245" fill="#0f172a" fill-opacity="0.35" stroke="#7dd3fc" stroke-width="3"/>
+  <rect x="445" y="210" width="260" height="6" fill="#bae6fd"/>
+  <rect x="445" y="295" width="260" height="6" fill="#bae6fd"/>
+  <rect x="460" y="155" width="110" height="55" rx="6" fill="#f8fafc" stroke="#0284c7" stroke-width="2"/>
+  <rect x="582" y="155" width="110" height="55" rx="6" fill="#0ea5e9" stroke="#0369a1" stroke-width="2"/>
+  <rect x="460" y="310" width="232" height="70" rx="6" fill="#e0f2fe" stroke="#0284c7" stroke-width="2"/>
+  <rect x="24" y="420" width="320" height="52" rx="8" fill="#0f172a" opacity="0.9"/>
+  <text x="42" y="452" fill="#e0f2fe" font-family="Arial, sans-serif" font-size="18" font-weight="bold">COLD CHAIN MICRO-STORAGE</text>
+</svg>

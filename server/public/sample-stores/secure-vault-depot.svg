@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <rect width="800" height="500" fill="#18181b"/>
+  <rect x="0" y="375" width="800" height="125" fill="#d4d4d8"/>
+  <!-- Reinforced Security Cage -->
+  <rect x="80" y="80" width="640" height="295" rx="8" fill="#27272a" stroke="#10b981" stroke-width="4"/>
+  <!-- Steel mesh grid -->
+  <line x1="200" y1="80" x2="200" y2="375" stroke="#3f3f46" stroke-width="2"/>
+  <line x1="320" y1="80" x2="320" y2="375" stroke="#3f3f46" stroke-width="2"/>
+  <line x1="440" y1="80" x2="440" y2="375" stroke="#3f3f46" stroke-width="2"/>
+  <line x1="560" y1="80" x2="560" y2="375" stroke="#3f3f46" stroke-width="2"/>
+  <!-- High-value electronics bins -->
+  <rect x="110" y="210" width="130" height="150" rx="6" fill="#0f766e" stroke="#2dd4bf" stroke-width="2"/>
+  <rect x="260" y="190" width="140" height="170" rx="6" fill="#1e293b" stroke="#38bdf8" stroke-width="2"/>
+  <rect x="420" y="230" width="130" height="130" rx="6" fill="#b45309" stroke="#fbbf24" stroke-width="2"/>
+  <rect x="570" y="200" width="120" height="160" rx="6" fill="#334155" stroke="#94a3b8" stroke-width="2"/>
+  <!-- Smart Access Lock Badge -->
+  <rect x="615" y="102" width="86" height="44" rx="6" fill="#064e3b" stroke="#10b981" stroke-width="2"/>
+  <text x="628" y="130" fill="#34d399" font-family="Arial, sans-serif" font-size="14" font-weight="bold">LOCKED</text>
+  <rect x="24" y="420" width="320" height="52" rx="8" fill="#0f172a" opacity="0.92"/>
+  <text x="42" y="452" fill="#f8fafc" font-family="Arial, sans-serif" font-size="18" font-weight="bold">SECURE ELECTRONICS VAULT</text>
+</svg>
